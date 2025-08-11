@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ArtStore — Customer Clustering</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="water-bg">
+  <div class="wrap">
+    <header class="hero">
+      <h1>ArtStore <span>Segmentation</span></h1>
+      <p class="lead">Discover which customer segment you belong to — based on what you buy.</p>
+    </header>
+
+    <main class="content card">
+      <form method="post" class="grid">
+        <label>🎨 Paint & Brushes ($/yr)</label>
+        <input name="paint_spend" type="number" step="0.01" value="120" required>
+        <label>✏️ Sketch & Drawing ($/yr)</label>
+        <input name="sketch_spend" type="number" step="0.01" value="80" required>
+        <label>🖌️ Craft & DIY ($/yr)</label>
+        <input name="craft_spend" type="number" step="0.01" value="60" required>
+        <label>📚 Art Books ($/yr)</label>
+        <input name="books_spend" type="number" step="0.01" value="40" required>
+        <label>🏺 Pottery & Sculpture ($/yr)</label>
+        <input name="pottery_spend" type="number" step="0.01" value="30" required>
+
+        <div class="actions">
+          <button class="btn" type="submit">Find my cluster</button>
+          <a class="btn ghost" href="/static/plots/dendrogram.png" target="_blank">View dendrogram</a>
+        </div>
+      </form>
+    </main>
+
+    <footer class="foot muted">Made with paint strokes • ArtStore Analytics</footer>
+  </div>
+</body>
+</html>

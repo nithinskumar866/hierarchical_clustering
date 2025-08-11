@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Your Cluster — ArtStore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  
+</head>
+<body class="water-bg">
+  <div class="wrap">
+    <header class="hero">
+      <h1>ArtStore Segmentation</h1>
+      <p class="lead">Cluster result</p>
+    </header>
+
+    <main class="content card result-card">
+      <h2>You're in <span class="cluster-pill">Cluster {{ cluster }}</span></h2>
+      <p class="muted">{{ desc.note }}</p>
+
+      <div class="plots">
+        <div class="plot">
+          <h5>Your spending profile</h5>
+          <img src="{{ url_for('static', filename='plots/user_profile.png') }}" alt="profile">
+        </div>
+        <div class="plot">
+          <h5>Cluster average</h5>
+          <img src="{{ url_for('static', filename='plots/cluster_' ~ cluster ~ '_radar.png') }}" alt="cluster">
+
+        </div>
+      </div>
+
+      <div class="details">
+        <ul>
+          <li>Avg paint spend: ${{ '%.2f'|format(desc.avg_paint) }}</li>
+          <li>Avg sketch spend: ${{ '%.2f'|format(desc.avg_sketch) }}</li>
+          <li>Avg craft spend: ${{ '%.2f'|format(desc.avg_craft) }}</li>
+          <li>Avg books spend: ${{ '%.2f'|format(desc.avg_books) }}</li>
+          <li>Avg pottery spend: ${{ '%.2f'|format(desc.avg_pottery) }}</li>
+        </ul>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="/">Try another</a>
+        <a class="btn ghost" href="/static/plots/dendrogram.png" target="_blank">View dendrogram</a>
+      </div>
+    </main>
+
+    <footer class="foot muted">Made with paint strokes • ArtStore Analytics</footer>
+  </div>
+</body>
+</html>

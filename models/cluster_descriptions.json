@@ -1,0 +1,47 @@
+{
+  "0": {
+    "dominant": "paint_spend",
+    "avg_paint": 547.4850980392157,
+    "avg_sketch": 310.0956862745098,
+    "avg_craft": 158.41,
+    "avg_books": 41.66137254901961,
+    "avg_pottery": 40.983921568627444,
+    "note": "Typical customers in this segment spend most on paint spend."
+  },
+  "1": {
+    "dominant": "pottery_spend",
+    "avg_paint": 211.56558823529414,
+    "avg_sketch": 102.46676470588235,
+    "avg_craft": 172.6691176470588,
+    "avg_books": 34.07411764705882,
+    "avg_pottery": 246.78529411764708,
+    "note": "Typical customers in this segment spend most on pottery spend."
+  },
+  "2": {
+    "dominant": "paint_spend",
+    "avg_paint": 228.33855828220857,
+    "avg_sketch": 111.24766871165643,
+    "avg_craft": 121.84944785276073,
+    "avg_books": 40.2066564417178,
+    "avg_pottery": 41.86828220858896,
+    "note": "Typical customers in this segment spend most on paint spend."
+  },
+  "3": {
+    "dominant": "craft_spend",
+    "avg_paint": 285.64882352941174,
+    "avg_sketch": 103.6770588235294,
+    "avg_craft": 665.1508823529412,
+    "avg_books": 34.16235294117647,
+    "avg_pottery": 28.914411764705882,
+    "note": "Typical customers in this segment spend most on craft spend."
+  },
+  "4": {
+    "dominant": "books_spend",
+    "avg_paint": 187.3492727272727,
+    "avg_sketch": 136.55545454545455,
+    "avg_craft": 191.2507272727273,
+    "avg_books": 194.85236363636366,
+    "avg_pottery": 61.274,
+    "note": "Typical customers in this segment spend most on books spend."
+  }
+}
