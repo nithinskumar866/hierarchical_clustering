@@ -1,5 +1,3 @@
-Got it ✅
-Here’s your **KNN-Based Health Risk Predictor** README in the same attractive style, with space for pictures and a “Done by Nithin” signature at the end.
 
 ---
 
