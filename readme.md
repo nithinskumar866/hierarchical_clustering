@@ -1,17 +1,12 @@
-Got it ✅
-Here’s your **KNN-Based Health Risk Predictor** README in the same attractive style, with space for pictures and a “Done by Nithin” signature at the end.
 
----
-
-```markdown
-# 🩺 KNN-Based Health Risk Predictor  
+#  KNN-Based Health Risk Predictor  
 
 > A **web-based Health Risk Prediction System** built using the **K-Nearest Neighbors (KNN)** algorithm and deployed with Flask.  
 > Predict potential health risks based on user medical metrics like **Age**, **BMI**, **Blood Pressure**, **Glucose Level**, and **Cholesterol**.  
 
 ---
 
-## 📌 Overview  
+##  Overview  
 
 This project uses a **KNN machine learning model** to predict whether a person’s health risk is **Low**, **Medium**, or **High**.  
 The **Flask web app** allows users to:
@@ -21,7 +16,7 @@ The **Flask web app** allows users to:
 
 ---
 
-## 🖼 Project Structure  
+##  Project Structure  
 
 ```
 
@@ -46,15 +41,15 @@ knn-health-predictor/
 
 ---
 
-## 🚀 How It Works  
+##  How It Works  
 
-### 1️⃣ Model Training (`train_model.py`)
+### 1 Model Training (`train_model.py`)
 - Loads dataset from `knn_health_risk_dataset.csv`
 - Scales features using `StandardScaler`
 - Trains **K-Nearest Neighbors** with Euclidean distance
 - Saves the trained model & scaler
 
-### 2️⃣ Web Application (`app.py`)
+### 2 Web Application (`app.py`)
 - Accepts **user health inputs** from form
 - Scales data using `scaler.pkl`
 - Predicts health risk category using `knn_model.pkl`
@@ -62,25 +57,23 @@ knn-health-predictor/
 
 ---
 
-## 📊 Example Visuals  
+##  Example Visuals  
 
 ### Web App Input Form  
-*(Add screenshot here)*  
-![Form Placeholder](static/images/form.png)  
+![alt text](image.png) 
 
 ---
 
 ### Prediction Result Page  
-*(Add screenshot here)*  
-![Result Placeholder](static/images/result.png)  
+![alt text](image-1.png)  
 
 ---
 
-## ⚙️ Installation & Setup  
+##  Installation & Setup  
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/knn-health-predictor.git
+git clone https://github.com/nithinskumar866/hierarchical_clustering.git
 cd knn-health-predictor
 
 # Install dependencies
@@ -97,7 +90,7 @@ Visit **[http://127.0.0.1:5000/](http://127.0.0.1:5000/)** in your browser.
 
 ---
 
-## 🧪 Sample Dataset
+##  Sample Dataset
 
 Example row from `knn_health_risk_dataset.csv`:
 
@@ -110,17 +103,17 @@ age,bmi,blood_pressure,glucose,cholesterol,risk
 
 ---
 
-## ✨ Features
+##  Features
 
-✅ Predict health risks using **KNN**
-✅ Accepts **Age, BMI, Blood Pressure, Glucose, Cholesterol**
-✅ Simple Flask-based web interface
-✅ Fast predictions from pre-trained model
-✅ Easy to customize or replace with other models
+Predict health risks using **KNN**
+ Accepts **Age, BMI, Blood Pressure, Glucose, Cholesterol**
+ Simple Flask-based web interface
+ Fast predictions from pre-trained model
+ Easy to customize or replace with other models
 
 ---
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 * Add user authentication
 * Track & visualize health trends over time
@@ -131,12 +124,6 @@ age,bmi,blood_pressure,glucose,cholesterol,risk
 ---
 
 
-## ✍️ Done By
 
-**Nithin .S**
-
-```
-
----
 
 
