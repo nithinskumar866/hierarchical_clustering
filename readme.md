@@ -121,11 +121,3 @@ paint_spend,sketch_spend,craft_spend,books_spend,pottery_spend
   - Provides descriptions for each customer segment.
 
 -----
-
-## Future Enhancements
-
-  - Integrate with a real customer database.
-  - Use a different clustering algorithm (e.g., K-Means) for comparison.
-  - Allow users to see the cluster profiles of all segments.
-  - Add authentication for a secure application.
-  - Improve the UI with a more modern front-end framework.
